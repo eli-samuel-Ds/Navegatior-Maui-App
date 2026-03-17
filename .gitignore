@@ -1,0 +1,58 @@
+# .NET MAUI .gitignore
+# Source: https://raw.githubusercontent.com/github/gitignore/main/community/DotNet/MAUI.gitignore
+
+# [Project specific ignores]
+# Ignorar archivos de documentación con información personal
+*.docx
+*.pdf
+
+# [Standard .NET ignores]
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esults/
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# [Visual Studio ignores]
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+.vsconfig
+
+# [Android ignores]
+*.apk
+*.aab
+*.dex
+*.class
+*.keystore
+!public.keystore
+
+# [iOS/Mac ignores]
+*.ds_store
+*.swp
+*.lock
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# [Windows ignores]
+AppPackages/
+BundleArtifacts/
+Package.StoreAssociation.xml
+_PkgInfo.txt
+
+# [MAUI specific]
+*.apptool/
+.fsharp/
